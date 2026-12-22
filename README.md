@@ -5,19 +5,20 @@ your event in plain language to the built-in AI assistant, share the link, and p
 **without creating an account**. DooDates highlights the best date.
 
 🌐 [doodates.com](https://doodates.com/en) · 🇫🇷 [Français](https://doodates.com/) · 🇪🇸 [Español](https://doodates.com/es)
-· 📖 [Documentation](https://doodates.com/en/docs) · 💶 [Pricing](https://doodates.com/en/pricing)
+· 📖 [Documentation](https://doodates.com/en/docs) · 🧭 [Features by plan](https://doodates.com/en/docs/features)
+· ▶️ [Live demo](https://doodates.com/en/demo) · 💶 [Pricing](https://doodates.com/en/pricing)
 
 > This repository contains documentation only. The DooDates source code is not public.
 
 ## What you can do
 
-| Feature | Without an account | Free account | Solo (paid) |
+| Feature | Discovery (no account) | Free account | Solo (paid) |
 |---|:-:|:-:|:-:|
 | Create date polls by hand (dates and time slots) | ✅ | ✅ | ✅ |
 | Participants vote without an account, unlimited | ✅ | ✅ | ✅ |
 | Create a poll by chatting with the AI | trial | trial | ✅ (fair use) |
-| Dashboard and email notifications | — | ✅ | ✅ |
-| Edit a poll after sending it | — | ✅ | ✅ |
+| Dashboard and email notifications | ✅ | ✅ | ✅ |
+| Edit a poll after sending it | ✅ | ✅ | ✅ |
 | CSV export | ✅ | ✅ | ✅ |
 | PDF, JSON and Markdown exports | — | — | ✅ |
 | Reusable participant groups | — | limited | ✅ |
@@ -25,7 +26,8 @@ your event in plain language to the built-in AI assistant, share the link, and p
 | Active polls / data retention | limited | limited | unlimited |
 
 Exact limits and prices are on the [pricing page](https://doodates.com/en/pricing), which is the
-reference. Installable on Android and iOS as a web app, in every plan. Available in English, French and
+reference; every feature and limit is listed on the [features by plan](https://doodates.com/en/docs/features) page.
+Try it first with the [live demo](https://doodates.com/en/demo) (no account, nothing saved). Installable on Android and iOS as a web app, in every plan. Available in English, French and
 Spanish.
 
 ## Use DooDates from your AI assistant
@@ -55,12 +57,14 @@ https://doodates.com/new?title=Team%20meeting&dates=2027-01-11,2027-01-12&slots=
 | `times` | per-date slots `YYYY-MM-DD@HH:MM-HH:MM`; takes precedence over `slots` |
 | `description`, `lang`, `src` | 500 characters; `fr`/`en`/`es`; `claude`, `chatgpt`, `lechat`, `gemini`, `perplexity`, `other` |
 
-Machine-readable summary: [doodates.com/llms.txt](https://doodates.com/llms.txt).
+Machine-readable summary: [doodates.com/llms.txt](https://doodates.com/llms.txt); full documentation as plain text:
+[doodates.com/llms-full.txt](https://doodates.com/llms-full.txt).
 
 ## How it compares
 
 - [DooDates vs Doodle](https://doodates.com/en/vs/doodle)
 - [DooDates vs Framadate](https://doodates.com/en/vs/framadate)
+- [DooDates vs QuickPoll](https://doodates.com/en/vs/quickpoll)
 
 ## Guides
 
